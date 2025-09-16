@@ -1,0 +1,133 @@
+{
+  "name": "Intech Process Automation",
+  "manager": {
+    "name": "Sheraz",
+    "experience": 10,
+    "email": "sheraz@intechww.com"
+  },
+  "teams": [
+    {
+      "id": 1,
+      "name": "Cynable",
+      "users": [
+        {
+          "id": 1,
+          "name": "Hooria",
+          "role": "Associate Software Engineer"
+        },
+        {
+          "id": 2,
+          "name": "Ahmed",
+          "role": "Senior Developer"
+        },
+        {
+          "id": 3,
+          "name": "Ayesha",
+          "role": "Software Engineer"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Empower Gpt",
+      "users": [
+        {
+          "id": 1,
+          "name": "Rida",
+          "role": "Associate Software Engineer"
+        },
+        {
+          "id": 2,
+          "name": "Sana",
+          "role": "Senior Developer"
+        },
+        {
+          "id": 3,
+          "name": "Zainab",
+          "role": "Software Engineer"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Digital Solutions",
+      "users": [
+        {
+          "id": 4,
+          "name": "Zahra",
+          "role": "UI/UX"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ML",
+      "users": [
+        {
+          "id": 5,
+          "name": "Ali",
+          "role": "UI/UX"
+        },
+        {
+          "id": 2,
+          "name": "Rabia",
+          "role": "Senior ML Engineer"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Marketing",
+      "users": [
+        {
+          "id": 1,
+          "name": "Dua ",
+          "role": "Marketing Lead"
+        },
+        {
+          "id": 2,
+          "name": "Hassan Amin",
+          "role": "Manager"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "DS",
+      "users": [
+        {
+          "id": 1,
+          "name": "Ahsan",
+          "role": "Developer"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Business Op",
+      "users": [
+        {
+          "id": 1,
+          "name": "Zaid",
+          "role": "Business Developer"
+        },
+        {
+          "id": 2,
+          "name": "Sara",
+          "role": "Business Analyst"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "BD",
+      "users": [
+        {
+          "id": 1,
+          "name": "sana",
+          "role": "dev"
+        }
+      ]
+    }
+  ]
+}
